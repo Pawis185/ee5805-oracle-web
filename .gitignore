@@ -1,0 +1,8 @@
+/target/
+/.tools/
+/.idea/
+/nbproject/private/
+*.log
+.env
+Api Key.txt
+Thumbs.db

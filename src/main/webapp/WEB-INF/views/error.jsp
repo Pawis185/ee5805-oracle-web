@@ -1,0 +1,3 @@
+<%@ page contentType="text/html;charset=UTF-8" %>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page unavailable - Oracle</title><link rel="stylesheet" href="${pageContext.request.contextPath}/assets/app.css"></head>
+<body class="error-page"><main><a class="brand" href="${pageContext.request.contextPath}/"><span class="brand-mark">卜</span><span>ORACLE</span></a><p class="section-number">A path obscured</p><h1>This page is unavailable.</h1><a class="button" href="${pageContext.request.contextPath}/">Return home</a></main></body></html>
